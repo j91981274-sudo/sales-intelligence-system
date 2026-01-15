@@ -1,0 +1,8 @@
+Date,Region,Product,UnitsSold,UnitPrice
+2024-01-01,North,Laptop,5,50000
+2024-01-02,South,Phone,10,30000
+2024-01-03,North,Laptop,,50000
+2024-01-04,East,Tablet,7,20000
+2024-01-05,South,Phone,8,30000
+2024-01-06,East,Laptop,3,50000
+2024-01-07,North,Tablet,6,
